@@ -165,17 +165,16 @@ It has two complementary parts.
 
 ### Engineering Stories
 
-**[R1: One Mission Contract Across Flight and Ground](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r1-flight-ground/)**
+| Story | Engineering question and evidence boundary |
+| --- | --- |
+| **[R1 · One Mission Contract Across Flight and Ground](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r1-flight-ground/)** | One stop-acquisition intent through **F Prime** and **OpenC3 COSMOS**, including a live command/telemetry verification loop. |
+| **[R2 · One Intent, Two Executions](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r2-pwnsat/)** | **PWNSAT/FlatSat** execution accountability: distinguish declared intent from evidence-supported runtime occurrences. **Offline proof; no physical FlatSat run.** |
+| **[R3 · One Bit, Zero Telemetry, and an Unknown Command That Ran](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r3-eds-cfs/)** | **CCSDS EDS, NASA EdsLib and cFS**: native generation, telemetry identity and unexpected Function Code dispatch behavior. |
+| **[R4 · SAFE Is Not Ready](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r4-safe-is-not-ready/)** | **OpenOBSW / OpenSVF** host-SIL: distinguish fault clearance, incomplete observations and a bounded thermal assessment. **No SAFE-exit authorization.** |
 
-Can one mission-level semantic root survive across independently owned flight and ground systems? R1 takes a concrete stop-acquisition intent through **F Prime** and **OpenC3 COSMOS** and demonstrates convergence in a live command/telemetry verification loop. [Technical Deep Dive](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r1-flight-ground/technical-deep-dive/).
+These are evidence-backed engineering investigations, **not feature showcases**. Their conclusions are limited to what each Reference Project actually demonstrates.
 
-**[R2: One Intent, Two Executions](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r2-pwnsat/)**
-
-What can we legitimately say about execution when one authorized mission operation crosses into an external runtime? R2 uses **PWNSAT/FlatSat** to investigate the distinction between command intent, projected representation, controlled presentation, runtime observations and evidence-supported execution claims.
-
-The Stories are not feature showcases built to guarantee a favorable outcome. They are engineering investigations whose conclusions remain bounded by what was actually demonstrated.
-
-[Explore the Reference Mission](https://orbitfabric.github.io/orbitfabric-reference-mission/) · [Browse Engineering Stories](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/) · [Reference Mission repository](https://github.com/OrbitFabric/orbitfabric-reference-mission)
+[Explore the Reference Mission](https://orbitfabric.github.io/orbitfabric-reference-mission/) · [Browse Engineering Stories and technical material](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/) · [Reference Mission repository](https://github.com/OrbitFabric/orbitfabric-reference-mission)
 
 ---
 
@@ -205,8 +204,7 @@ These commitments are as important as individual features. They allow the compon
 | See an unfamiliar mission as an engineering system | [Studio](https://github.com/OrbitFabric/orbitfabric-studio) |
 | Connect mission intent to a native toolchain | [F Prime](https://github.com/OrbitFabric/orbitfabric-fprime-adapter), [OpenC3 COSMOS](https://github.com/OrbitFabric/orbitfabric-openc3-cosmos-adapter), [EDS/cFS](https://github.com/OrbitFabric/orbitfabric-eds-cfs-adapter), [OpenOBSW/OpenSVF](https://github.com/OrbitFabric/orbitfabric-openobsw-opensvf-adapter) |
 | Follow a structured mission tutorial or inspect scenarios | [Reference Mission](https://orbitfabric.github.io/orbitfabric-reference-mission/) |
-| Examine an accepted flight/ground integration proof | [Engineering Story R1](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r1-flight-ground/) |
-| Explore the limits of execution accountability | [Engineering Story R2](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/r2-pwnsat/) |
+| Explore evidence-backed integration experiments and their limits | [Engineering Stories R1–R4](https://orbitfabric.github.io/orbitfabric-reference-mission/engineering-stories/) |
 | Build or install a compatible adapter | [Adapter Template](https://github.com/OrbitFabric/orbitfabric-adapter-template), [Catalog](https://github.com/OrbitFabric/orbitfabric-adapter-catalog) and [Release Source](https://github.com/OrbitFabric/orbitfabric-github-release-source) |
 
 
